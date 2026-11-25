@@ -138,3 +138,22 @@
     trackFormError: function (type, provider) { trackEvent('form_error', { form_type: type, provider: provider || 'website' }); }
   };
 })();
+
+/* Metricool website analytics */
+(function () {
+  'use strict';
+  if (!(window.location.hostname === "redrivercantina.com" || window.location.hostname === "www.redrivercantina.com")) return;
+  var path = window.location.pathname.toLowerCase().replace(/\/+$/, '');
+  var hash = "";
+  if (path === '/richmond' || path.indexOf('/richmond/') === 0) hash = '4ac7cbb7d8209f9c936bedb08934f28';
+  if (path === '/leaguecity' || path.indexOf('/leaguecity/') === 0) hash = '6fef15e8b824e9018adf365b2c4b239';
+  if (!hash || window.__rivaMetricoolLoaded) return;
+  window.__rivaMetricoolLoaded = true;
+  var script = document.createElement('script');
+  script.src = 'https://tracker.metricool.com/resources/be.js';
+  script.async = true;
+  script.onload = function () {
+    if (window.beTracker) window.beTracker.t({ hash: hash });
+  };
+  document.head.appendChild(script);
+})();
