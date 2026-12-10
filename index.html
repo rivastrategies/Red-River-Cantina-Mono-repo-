@@ -86,10 +86,18 @@
         transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
         border: 2px solid transparent;
         color: inherit;
+        position: relative;
+      }
+
+      .location-card-hit {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        border-radius: inherit;
       }
 
       .location-card:hover,
-      .location-card:focus-visible {
+      .location-card:focus-within {
         transform: translateY(-5px);
         box-shadow: 0 16px 48px rgba(15, 118, 110, 0.18);
         border-color: #0f766e;
@@ -139,6 +147,15 @@
         color: #5a6a70;
         text-align: center;
         margin: 0 0 28px;
+        position: relative;
+        z-index: 2;
+        display: block;
+        text-decoration: none;
+      }
+
+      .location-card-phone:hover,
+      .location-card-phone:focus-visible {
+        text-decoration: underline;
       }
 
       .location-card-btn {
@@ -226,24 +243,26 @@
         <div class="locations-grid">
 
           <!-- League City -->
-          <a class="location-card" href="./LeagueCity/" aria-label="Red River Cantina League City">
+          <div class="location-card">
+            <a class="location-card-hit" href="./LeagueCity/" aria-label="Red River Cantina League City"></a>
             <img src="./LeagueCity/rrcLogo-optimized.webp" alt="Red River Cantina League City" fetchpriority="high" decoding="async" />
             <p class="location-card-name">Red River Cantina</p>
             <p class="location-card-address">1911 E. Main St. Suite A</p>
             <p class="location-card-city">League City, TX 77573</p>
-            <p class="location-card-phone">281-557-8156</p>
+            <a class="location-card-phone" href="tel:+12815578156">281-557-8156</a>
             <span class="location-card-btn">Visit This Location</span>
-          </a>
+          </div>
 
           <!-- Richmond -->
-          <a class="location-card" href="./Richmond/" aria-label="Red River Cantina Richmond">
+          <div class="location-card">
+            <a class="location-card-hit" href="./Richmond/" aria-label="Red River Cantina Richmond"></a>
             <img src="./Richmond/rrcLogo-optimized.webp" alt="Red River Cantina Richmond" fetchpriority="high" decoding="async" />
             <p class="location-card-name">Red River Cantina</p>
             <p class="location-card-address">19220 W. Bellfort Blvd.</p>
             <p class="location-card-city">Richmond, TX 77407</p>
-            <p class="location-card-phone">346-279-1192</p>
+            <a class="location-card-phone" href="tel:+13462791192">346-279-1192</a>
             <span class="location-card-btn">Visit This Location</span>
-          </a>
+          </div>
 
         </div>
       </section>
