@@ -2655,3 +2655,13 @@ a.location-logo:hover {
   }
 }
 
+
+a.phone-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.phone-link:hover,
+a.phone-link:focus-visible {
+  text-decoration: underline;
+}

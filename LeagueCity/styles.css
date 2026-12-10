@@ -2548,3 +2548,13 @@ a.location-logo:hover {
     grid-template-columns: 1fr;
   }
 }
+
+a.phone-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.phone-link:hover,
+a.phone-link:focus-visible {
+  text-decoration: underline;
+}
