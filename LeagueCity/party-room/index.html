@@ -259,7 +259,7 @@
             <div class="slide-overlay"></div>
             <div class="container carousel-content">
               <h2>Private & Semi-Private</h2>
-              <p class="slide-tagline">Flexible seating arrangements for groups of 20-150 guests.</p>
+              <p class="slide-tagline">Flexible seating arrangements for groups of 30-150 guests.</p>
               <a href="#" class="btn btn-modern" data-party-modal-trigger>Schedule Your Party</a>
             </div>
           </div>
@@ -340,7 +340,7 @@
 
           <article class="feature-box feature-notes">
             <h3>Special Notes</h3>
-            <p>There is a 20 Guest minimum for all party room events.</p>
+            <p>There is a 30 Guest minimum for all party room events.</p>
             <p>Reserve your event at least 2 weeks in advance for best availability.</p>
             <p>Tax & Gratuity are not included in the menu prices.</p>
           </article>
@@ -549,14 +549,20 @@
               <input type="tel" name="phone" autocomplete="tel" required />
             </label>
             <label class="party-modal__field">
+              <span>Number of Guests</span>
+              <input type="number" name="guests" min="30" placeholder="Minimum 30 guests" />
+            </label>
+          </div>
+          <div class="party-modal__row">
+            <label class="party-modal__field">
               <span>Event Date</span>
               <input type="date" name="eventDate" />
             </label>
+            <label class="party-modal__field">
+              <span>Event Time</span>
+              <input type="time" name="eventTime" />
+            </label>
           </div>
-          <label class="party-modal__field party-modal__field--full">
-            <span>Number of Guests</span>
-            <input type="number" name="guests" min="20" placeholder="Minimum 20 guests" />
-          </label>
           <label class="party-modal__field party-modal__field--full">
             <span>Message</span>
             <textarea name="message" rows="4" placeholder="Tell us about your event..."></textarea>
@@ -644,7 +650,7 @@
     {
       "@type": "EventVenue",
       "name": "Red River Cantina Party Room",
-      "description": "Private and semi-private party room for 20-150 guests. Perfect for birthday parties, corporate events, graduations, and family gatherings. Includes dedicated coordinator, professional service staff, table setup, linens, and cleanup.",
+      "description": "Private and semi-private party room for 30-150 guests. Perfect for birthday parties, corporate events, graduations, and family gatherings. Includes dedicated coordinator, professional service staff, table setup, linens, and cleanup.",
       "url": "https://redrivercantina.com/LeagueCity/party-room/",
       "containedInPlace": {
         "@id": "https://redrivercantina.com/LeagueCity/#restaurant"
