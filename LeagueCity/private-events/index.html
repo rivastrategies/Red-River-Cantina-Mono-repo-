@@ -141,7 +141,7 @@
             <div class="slide-overlay"></div>
             <div class="container carousel-content">
               <h2>Private & Semi-Private</h2>
-              <p class="slide-tagline">Flexible seating arrangements for groups of 20-150 guests.</p>
+              <p class="slide-tagline">Flexible seating arrangements for groups of 30-150 guests.</p>
               <a href="#" class="btn btn-modern" data-party-modal-trigger>Schedule Your Party</a>
             </div>
           </div>
@@ -222,7 +222,7 @@
 
           <article class="feature-box feature-notes">
             <h3>Special Notes</h3>
-            <p>There is a 20 Guest minimum for party room reservations.</p>
+            <p>There is a 30 Guest minimum for party room reservations.</p>
             <p>Reserve your event at least 2 weeks in advance for best availability.</p>
             <p>Tax & Gratuity are not included in the menu prices.</p>
           </article>
@@ -435,13 +435,19 @@
               <input type="tel" id="party-phone" name="phone" required>
             </div>
             <div class="form-group">
+              <label for="party-guests">Number of Guests</label>
+              <input type="number" id="party-guests" name="guests" min="30" placeholder="Minimum 30 guests">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
               <label for="party-eventDate">Event Date</label>
               <input type="date" id="party-eventDate" name="eventDate">
             </div>
-          </div>
-          <div class="form-group">
-            <label for="party-guests">Number of Guests</label>
-            <input type="number" id="party-guests" name="guests" min="20" placeholder="Minimum 20 guests">
+            <div class="form-group">
+              <label for="party-eventTime">Event Time</label>
+              <input type="time" id="party-eventTime" name="eventTime">
+            </div>
           </div>
           <div class="form-group">
             <label for="party-message">Message</label>
@@ -537,7 +543,7 @@
       "@type": "EventVenue",
       "name": "Red River Cantina Private Events",
       "description": "Private event venue for corporate functions, rehearsal dinners, celebrations, and special occasions. Customizable menus and dedicated event coordinator.",
-      "url": "https://redrivercantina.com/LeagueCity/private-events.html",
+      "url": "https://redrivercantina.com/LeagueCity/private-events/",
       "containedInPlace": {
         "@id": "https://redrivercantina.com/LeagueCity/#restaurant"
       }
@@ -561,12 +567,13 @@
           "@type": "ListItem",
           "position": 3,
           "name": "Private Events",
-          "item": "https://redrivercantina.com/LeagueCity/private-events.html"
+          "item": "https://redrivercantina.com/LeagueCity/private-events/"
         }
       ]
     }
   ]
 }
     </script>
+    <script defer src="/analytics-events.js"></script>
   </body>
 </html>

@@ -844,6 +844,7 @@
 .party-modal__form .form-group {
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .party-modal__form .form-group label {
@@ -855,6 +856,10 @@
 
 .party-modal__form input,
 .party-modal__form textarea {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
   padding: 0.65rem;
   border: 2px solid #e5e7eb;
   border-radius: 6px;
@@ -946,6 +951,7 @@
   display: flex;
   flex-direction: column;
   text-align: left;
+  min-width: 0;
 }
 
 .catering-modal__form .form-group label {
@@ -958,6 +964,10 @@
 .catering-modal__form input,
 .catering-modal__form select,
 .catering-modal__form textarea {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
   padding: 0.75rem;
   border: 2px solid #e5e7eb;
   border-radius: 6px;

@@ -38,7 +38,7 @@
   function formType() {
     if (path.indexOf('career') !== -1) return 'career_application';
     if (path.indexOf('community') !== -1) return 'community_request';
-    if (path.indexOf('party-room') !== -1) return 'party_room';
+    if (path.indexOf('party-room') !== -1 || path.indexOf('private-events') !== -1) return 'party_room';
     if (path.indexOf('catering') !== -1) return 'catering';
     return 'contact';
   }

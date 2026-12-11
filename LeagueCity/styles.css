@@ -1304,6 +1304,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
+  min-width: 0;
 }
 
 .party-modal__field span {
@@ -1315,6 +1316,8 @@ body {
 .party-modal__field input,
 .party-modal__field textarea {
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   padding: 0.75rem 1rem;
   border: 1px solid #ddd;
   border-radius: 8px;
@@ -1593,7 +1596,55 @@ a.location-logo:hover {
   }
 
   .party-modal__dialog {
-    padding: 2rem 1.5rem;
+    padding: 2rem 1.5rem 1.75rem;
+  }
+}
+
+/* Party and catering modals sit above the floating Order Online button
+   and scroll inside the viewport so every field and the submit button stay reachable. */
+body:has(#party-modal.is-open) .sticky-order-btn,
+body:has(#catering-modal.is-open) .sticky-order-btn {
+  display: none;
+}
+
+#party-modal.is-open,
+#catering-modal.is-open {
+  z-index: 1200;
+  align-items: flex-start;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: 0.75rem 0.75rem 1.5rem;
+}
+
+#party-modal.is-open .party-modal__dialog,
+#catering-modal.is-open .catering-modal__dialog {
+  max-height: none;
+  margin: 0 auto;
+  width: min(560px, 100%);
+  scroll-margin-top: 0.75rem;
+  scroll-margin-bottom: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  #party-modal.is-open,
+  #catering-modal.is-open {
+    align-items: safe center;
+    padding: 1.25rem;
+  }
+
+  #party-modal.is-open .party-modal__dialog,
+  #catering-modal.is-open .catering-modal__dialog {
+    max-height: none;
+    overflow: visible;
+  }
+
+  #party-modal.is-open .party-modal__dialog {
+    width: min(560px, 100%);
+  }
+
+  #catering-modal.is-open .catering-modal__dialog {
+    width: min(700px, 100%);
   }
 }
 
