@@ -13,12 +13,14 @@
     a { display: inline-block; margin: .5rem; padding: .8rem 1.1rem; border-radius: .35rem; background: #d6682f; color: #fff; font-weight: 700; text-decoration: none; }
     a.secondary { background: transparent; border: 1px solid #f5e7cf; }
   </style>
+  <script src="/consent.js"></script>
 </head>
 <body>
-  <main>
+  <a class="skip-link" href="#main-content">Skip To Main Content</a>
+  <main id="main-content">
     <section>
       <p>404</p>
-      <h1>We could not find that page.</h1>
+      <h1>We Could Not Find That Page.</h1>
       <p>The address may have changed, or the link may be out of date. Choose a location to get back to Red River Cantina.</p>
       <a href="/LeagueCity/">League City</a>
       <a href="/Richmond/">Richmond</a>
@@ -26,5 +28,13 @@
     </section>
   </main>
   <script defer src="/analytics-events.js"></script>
+<footer class="rrc-legal-footer">
+<nav class="rrc-legal-nav" aria-label="Legal">
+  <a href="/privacy-policy/">Privacy Policy</a>
+  <a href="/terms/">Terms Of Service</a>
+  <a href="/accessibility/">Accessibility Statement</a>
+  <button type="button" class="rrc-cookie-settings" data-cookie-settings>Cookie Settings</button>
+</nav>
+</footer>
 </body>
 </html>

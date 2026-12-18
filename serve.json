@@ -3,6 +3,12 @@
   "trailingSlash": true,
   "directoryListing": false,
   "rewrites": [
+    { "source": "/privacy-policy", "destination": "/privacy-policy/index.html" },
+    { "source": "/privacy-policy/", "destination": "/privacy-policy/index.html" },
+    { "source": "/terms", "destination": "/terms/index.html" },
+    { "source": "/terms/", "destination": "/terms/index.html" },
+    { "source": "/accessibility", "destination": "/accessibility/index.html" },
+    { "source": "/accessibility/", "destination": "/accessibility/index.html" },
     { "source": "/LeagueCity", "destination": "/LeagueCity/index.html" },
     { "source": "/LeagueCity/", "destination": "/LeagueCity/index.html" },
     { "source": "/LeagueCity/menu", "destination": "/LeagueCity/menu/index.html" },
