@@ -1,5 +1,5 @@
 // Service Worker for Red River Cantina - League City
-const CACHE_NAME = 'rrc-lc-cache-v2';
+const CACHE_NAME = 'rrc-lc-cache-v3';
 const PRECACHE_ASSETS = [
   './',
   './index.html',
@@ -43,6 +43,17 @@ self.addEventListener('fetch', (event) => {
 
   // Skip chrome-extension and other non-http(s) requests
   if (!url.protocol.startsWith('http')) return;
+
+  // Never cache or serve analytics beacons. They load only after consent.
+  if (
+    url.hostname === 'www.googletagmanager.com' ||
+    url.hostname === 'www.google-analytics.com' ||
+    url.hostname === 'analytics.google.com' ||
+    url.hostname === 'tracker.metricool.com' ||
+    url.hostname.endsWith('.google-analytics.com')
+  ) {
+    return;
+  }
 
   // Cache-first for images
   if (request.destination === 'image' || /\.(png|jpg|jpeg|webp|gif|svg|ico)$/i.test(url.pathname)) {

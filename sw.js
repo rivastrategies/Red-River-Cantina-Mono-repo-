@@ -1,5 +1,5 @@
 // Service Worker for Red River Cantina
-const CACHE_NAME = 'rrc-cache-v1';
+const CACHE_NAME = 'rrc-cache-v2';
 const PRECACHE_ASSETS = [
   '/',
   '/index.html',
@@ -38,6 +38,17 @@ self.addEventListener('fetch', (event) => {
 
   // Skip non-GET requests
   if (request.method !== 'GET') return;
+
+  // Never cache or serve analytics beacons. They load only after consent.
+  if (
+    url.hostname === 'www.googletagmanager.com' ||
+    url.hostname === 'www.google-analytics.com' ||
+    url.hostname === 'analytics.google.com' ||
+    url.hostname === 'tracker.metricool.com' ||
+    url.hostname.endsWith('.google-analytics.com')
+  ) {
+    return;
+  }
 
   // Skip chrome-extension and other non-http(s) requests
   if (!url.protocol.startsWith('http')) return;
