@@ -222,10 +222,35 @@
 }
 </script>
   <script src="/consent.js"></script>
+
+<style>
+  .holiday-hours-notice { background: #fff8ec; border-bottom: 3px solid #cc0000; color: #2b2b2b; padding: 0.9rem 0; }
+  .holiday-hours-inner { text-align: center; }
+  .holiday-hours-title { margin: 0 0 0.35rem; font-family: "Oswald", sans-serif; font-size: 1.15rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: #cc0000; }
+  .holiday-hours-list { list-style: none; margin: 0; padding: 0; font-size: 0.95rem; line-height: 1.55; }
+  .holiday-hours-list strong { font-weight: 600; }
+  .weekly-specials { background: #fff; padding: 3rem 0; }
+  .weekly-specials h2 { text-align: center; margin: 0 0 1.5rem; font-weight: 500; }
+  .weekly-specials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; }
+  .weekly-special-card { background: #fbfaf7; border-top: 3px solid #cc0000; border-radius: 8px; padding: 1.25rem; text-align: center; }
+  .weekly-special-card h3 { margin: 0 0 0.5rem; font-weight: 500; }
+  .weekly-special-card p { margin: 0; line-height: 1.55; }
+</style>
 </head>
   <body>
   <a class="skip-link" href="#main-content">Skip To Main Content</a>
     <main id="main-content">
+      <!-- Holiday Hours Notice (staged 2026-12-21) -->
+      <aside class="holiday-hours-notice" aria-label="Holiday Hours">
+        <div class="container holiday-hours-inner">
+          <p class="holiday-hours-title">Holiday Hours</p>
+          <ul class="holiday-hours-list">
+            <li><strong>Christmas Eve, Thursday, December 24:</strong> All locations close at 4:00 PM (doors close and last seating at 4:00 PM)</li>
+            <li><strong>New Year's Eve, Thursday, December 31:</strong> Regular hours, 11:00 AM to 9:00 PM</li>
+            <li><strong>New Year's Day, Friday, January 1:</strong> Regular hours, 11:00 AM to 10:00 PM</li>
+          </ul>
+        </div>
+      </aside>
 
       <!-- Hero Banner -->
       <section class="locations-hero" aria-label="Our Locations">
