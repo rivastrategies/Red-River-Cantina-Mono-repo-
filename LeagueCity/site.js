@@ -689,6 +689,7 @@ document.addEventListener('DOMContentLoaded', () => {
         
         if (response.ok) {
           showFormStatus(cateringForm, 'success', 'Thanks for contacting Red River Cantina about catering. Our team will follow up shortly.');
+          if (typeof window.rrMetaLead === 'function') window.rrMetaLead('catering_inquiry');
           cateringForm.reset();
         } else {
           showFormStatus(cateringForm, 'error', 'There was a problem submitting your request. Please try again or call us directly.');
@@ -744,6 +745,7 @@ document.addEventListener('DOMContentLoaded', () => {
         
         if (response.ok) {
           showFormStatus(form, 'success', 'Thanks for contacting Red River Cantina. Our team will follow up shortly.');
+          if ((action.includes('xqeyblgw') || formData.get('form_name') === 'Catering' || form.hasAttribute('data-catering-form')) && typeof window.rrMetaLead === 'function') window.rrMetaLead('catering_inquiry');
           form.reset();
         } else {
           showFormStatus(form, 'error', 'There was a problem submitting your application. Please try again or call us directly.');
