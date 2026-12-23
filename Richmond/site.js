@@ -627,6 +627,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         cateringForm.reset();
         setCateringStatus('is-success', 'Thanks for your catering request. Our team will follow up shortly.');
+        if (typeof window.rrMetaLead === 'function') window.rrMetaLead('catering_inquiry');
       } catch (_error) {
         setCateringStatus('is-error', 'There was a problem sending your request. Please try again or call us at 346-279-1192.');
       } finally {
