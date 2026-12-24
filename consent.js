@@ -275,7 +275,7 @@
     return '' +
       '<div class="rrc-consent__panel" tabindex="-1">' +
         '<p class="rrc-consent__title" id="rrc-consent-title">Cookies And Analytics</p>' +
-        '<p id="rrc-consent-desc">Red River Cantina uses Google Analytics 4 and Metricool to understand how this website is used. Those tools stay off unless you choose Accept. Decline leaves them off. You can change this choice any time with Cookie Settings in the footer. Read the <a href="/privacy-policy/">Privacy Policy</a>.</p>' +
+        '<p id="rrc-consent-desc">Red River Cantina uses Google Analytics 4, Metricool, and Meta Pixel to understand how this website is used. Those tools stay off unless you choose Accept. Decline leaves them off. You can change this choice any time with Cookie Settings in the footer. Read the <a href="/privacy-policy/">Privacy Policy</a>.</p>' +
         '<p class="rrc-consent__gpc" id="rrc-consent-gpc" hidden>Your browser is sending Global Privacy Control. We treat that signal as Decline, so non-essential analytics and the Meta Pixel stay off while it is on.</p>' +
         '<div class="rrc-consent__actions">' +
           '<button type="button" class="rrc-consent__btn" data-consent-choice="decline">Decline</button>' +
