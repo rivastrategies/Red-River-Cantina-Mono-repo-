@@ -2666,6 +2666,38 @@ a.phone-link:focus-visible {
   text-decoration: underline;
 }
 
+.guest-questions {
+  background: linear-gradient(180deg, #fbfaf7, #f6f1e8);
+  padding: 2.3rem 0 2.7rem;
+}
+
+.guest-questions h2 {
+  margin: 0 0 1.5rem;
+  font-family: "Oswald", sans-serif;
+  font-size: clamp(2rem, 3vw + 1rem, 2.8rem);
+  line-height: 1.1;
+  text-align: center;
+  color: var(--ink);
+}
+
+.guest-questions article {
+  max-width: 48rem;
+  margin: 0 auto 1.25rem;
+}
+
+.guest-questions h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.15rem;
+  line-height: 1.35;
+  color: var(--teal-deep);
+}
+
+.guest-questions p {
+  margin: 0;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
